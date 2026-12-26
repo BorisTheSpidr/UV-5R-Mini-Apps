@@ -1,0 +1,13 @@
+{
+  "name": "MORSE KOCH",
+  "title": "Morse Koch - listening trainer",
+  "version": "1.0",
+  "author": "@BorisTheSpidr",
+  "category": "Tools",
+  "description": "Learn Morse by ear. Start with K and M at 20 WPM, add a character at 90% accuracy, review mistakes or copy short CW exchanges on paper.",
+  "source": "koch.c",
+  "picture": "koch.png",
+  "needs": "SYS_FEATURE_STORE",
+  "system": "1.0.25",
+  "warning": "Local audio only. You may miss calls during practice. Start at low volume."
+}
